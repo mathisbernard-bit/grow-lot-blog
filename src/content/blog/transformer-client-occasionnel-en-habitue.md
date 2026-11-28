@@ -122,3 +122,4 @@ Transformer un occasionnel en habitué prend 2 à 3 mois de dispositif bien rég
 - [Carte de fidélité numérique : pourquoi Apple Wallet et Google Wallet changent tout en 2026](/blog/carte-fidelite-numerique-wallet)
 - [SMS marketing pour restaurant : faire revenir vos clients au bon moment](/blog/sms-marketing-restaurant-fidelisation)
 - [Programme de parrainage client : vos habitués deviennent vos ambassadeurs](/blog/programme-parrainage-client-commercants)
+- [Réactiver ses clients inactifs : la méthode en 90 jours](/blog/reactiver-clients-inactifs-commerce-restaurant)

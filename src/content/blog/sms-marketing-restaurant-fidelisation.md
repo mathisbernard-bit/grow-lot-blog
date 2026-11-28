@@ -119,3 +119,5 @@ Avec Grow Lot, l’objectif est de transformer chaque visite en relation suivie 
 Choisissez un créneau que vous souhaitez remplir dans les sept prochains jours. Identifiez les clients qui ont accepté de recevoir vos communications, écrivez une invitation de moins de 160 caractères, ajoutez un lien de réservation et mesurez le résultat pendant 48 heures.
 
 La meilleure stratégie SMS pour un restaurant n’est pas celle qui envoie le plus de messages. C’est celle qui crée le plus de bonnes raisons de revenir, sans abîmer la confiance. Pour structurer votre programme de fidélisation et automatiser vos retours clients, découvrez Grow Lot : https://go.grow-lot.com/cenvFVu
+
+Et pour aller plus loin sur les messages à envoyer aux clients qui ne sont pas revenus depuis longtemps, notre guide pour [réactiver ses clients inactifs](/blog/reactiver-clients-inactifs-commerce-restaurant) détaille la séquence complète sur 90 jours.
