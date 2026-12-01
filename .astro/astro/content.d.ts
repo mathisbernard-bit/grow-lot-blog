@@ -159,6 +159,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"carte-fidelite-commerce-programme-rentable.md": {
+	id: "carte-fidelite-commerce-programme-rentable.md";
+  slug: "carte-fidelite-commerce-programme-rentable";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "carte-fidelite-numerique-wallet.md": {
 	id: "carte-fidelite-numerique-wallet.md";
   slug: "carte-fidelite-numerique-wallet";
@@ -169,6 +176,13 @@ declare module 'astro:content' {
 "comment-obtenir-avis-google-restaurant.md": {
 	id: "comment-obtenir-avis-google-restaurant.md";
   slug: "comment-obtenir-avis-google-restaurant";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"etre-recommande-par-chatgpt-geo-commerce-local.md": {
+	id: "etre-recommande-par-chatgpt-geo-commerce-local.md";
+  slug: "etre-recommande-par-chatgpt-geo-commerce-local";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -201,6 +215,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"mesurer-fidelisation-client-indicateurs-commerce.md": {
+	id: "mesurer-fidelisation-client-indicateurs-commerce.md";
+  slug: "mesurer-fidelisation-client-indicateurs-commerce";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "programme-fidelite-restaurant-2026.md": {
 	id: "programme-fidelite-restaurant-2026.md";
   slug: "programme-fidelite-restaurant-2026";
@@ -211,6 +232,13 @@ declare module 'astro:content' {
 "programme-parrainage-client-commercants.md": {
 	id: "programme-parrainage-client-commercants.md";
   slug: "programme-parrainage-client-commercants";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"reactiver-clients-inactifs-commerce-restaurant.md": {
+	id: "reactiver-clients-inactifs-commerce-restaurant.md";
+  slug: "reactiver-clients-inactifs-commerce-restaurant";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">

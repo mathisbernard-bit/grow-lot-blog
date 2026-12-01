@@ -4,7 +4,7 @@ const isEN = lang === 'en';
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const logoUrl = "https://media.base44.com/images/public/69d90908f4f5dee0cdc0b7ac/7df7d4a03_Logoblanc.png";
 const signupUrl = "https://app.grow-lot.com?utm_source=growlot-blog&utm_medium=blog&utm_campaign=cta";
-const siteUrl = "https://grow-lot.com";
+const siteUrl = "https://www.grow-lot.com";
 const blogUrl = "https://blog.grow-lot.com";
 const isArticle = !!date;
 
@@ -17,6 +17,24 @@ const i18n = {
   ctaBoxTitle: isEN ? "Ready to grow customer loyalty?" : "Prêt à fidéliser vos clients avec Grow Lot ?",
   ctaBoxDesc: isEN ? "Lucky wheel, automated Google review collection, smart review filter — all in one, from €19/month." : "Roue de la fortune, collecte d'avis automatisée, filtre intelligent d'avis — tout en un, à partir de 19 € HT/mois.",
   ctaBoxBtn: isEN ? "Start for free →" : "Démarrer gratuitement →",
+  ctaBoxLoyaltyCard: isEN ? "Discover the Wallet loyalty card →" : "Découvrir la carte de fidélité Wallet →",
+  ctaBoxPricing: isEN ? "See pricing" : "Voir les tarifs",
+  footerProductTitle: isEN ? "Product" : "Produit",
+  productLinks: isEN ? [
+    { label: "Loyalty card (Wallet)", href: "https://www.grow-lot.com/en/loyalty-card/" },
+    { label: "Google reviews", href: "https://www.grow-lot.com/en/google-reviews/" },
+    { label: "QR code game", href: "https://www.grow-lot.com/en/qr-code-game/" },
+    { label: "Marketing campaigns", href: "https://www.grow-lot.com/en/marketing-campaigns/" },
+    { label: "Integrations", href: "https://www.grow-lot.com/en/integrations/" },
+    { label: "Pricing", href: "https://www.grow-lot.com/en/pricing/" },
+  ] : [
+    { label: "Carte de fidélité Wallet", href: "https://www.grow-lot.com/carte-de-fidelite/" },
+    { label: "Avis Google", href: "https://www.grow-lot.com/avis-google/" },
+    { label: "Jeu QR code", href: "https://www.grow-lot.com/jeu-qr-code/" },
+    { label: "Campagnes marketing", href: "https://www.grow-lot.com/campagnes-marketing/" },
+    { label: "Intégrations", href: "https://www.grow-lot.com/integrations/" },
+    { label: "Tarifs", href: "https://www.grow-lot.com/tarifs/" },
+  ],
   faqTitle: isEN ? "Frequently Asked Questions" : "Questions fréquentes",
   altLangLabel: isEN ? "🇫🇷 Français" : "🇬🇧 English",
   altLangHref: isEN ? "/" : "/en",
@@ -397,6 +415,10 @@ const breadcrumbSchema = isArticle ? {
     }
     .site-footer a { color: rgba(255,255,255,.5); }
     .site-footer a:hover { color: var(--yellow); text-decoration: none; }
+    .footer-products { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; justify-content: center; align-items: center; margin: 0 0 1.2rem; padding-bottom: 1.2rem; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .footer-products-title { font-weight: 700; color: rgba(255,255,255,.7); text-transform: uppercase; letter-spacing: .07em; font-size: .68rem; }
+    .cta-box a.cta-secondary { display: block; background: none; color: rgba(255,255,255,.9) !important; font-family: inherit; font-size: .82rem; font-weight: 600; padding: 0; margin: 1rem auto 0; text-decoration: underline; }
+    .cta-box a.cta-secondary:hover { background: none; color: var(--yellow) !important; transform: none; }
 
     @media (max-width: 640px) {
       .hero { padding: 3rem 4% 2.5rem; }
@@ -426,7 +448,13 @@ const breadcrumbSchema = isArticle ? {
   </div>
 
   <footer class="site-footer">
-    <p>© {new Date().getFullYear()} <a href={siteUrl} target="_blank">Grow Lot</a> — {i18n.footerTagline}</p>
+    <nav class="footer-products" aria-label={i18n.footerProductTitle}>
+      <span class="footer-products-title">{i18n.footerProductTitle}</span>
+      {i18n.productLinks.map((l: {label: string, href: string}) => (
+        <a href={l.href} target="_blank" rel="noopener">{l.label}</a>
+      ))}
+    </nav>
+    <p>© {new Date().getFullYear()} <a href={siteUrl} target="_blank" rel="noopener">Grow Lot</a> — {i18n.footerTagline}</p>
     <p>{i18n.footerDisclaimer}</p>
   </footer>
 </body>

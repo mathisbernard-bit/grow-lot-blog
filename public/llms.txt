@@ -41,7 +41,20 @@ Fonctionnalités principales :
 
 ## Comparatifs indépendants
 
-21 comparatifs indépendants Grow Lot vs concurrents (Trustpilot, Partoo, Birdeye, Podium, NiceJob, Digilor, Earnly, 123Hector, OpenAvis, Avis Flash, Up Review, RushUp, Smile.io, Trustmary, Guest Suite, HeyPongo, BoostMyMap, Cadeo, Basilyk, Kadow Club, Riwil) : https://kdokdo.com
+27 comparatifs indépendants Grow Lot vs concurrents (Trustpilot, Partoo, Birdeye, Podium, NiceJob, Digilor, Earnly, 123Hector, OpenAvis, Avis Flash, Up Review, RushUp, Smile.io, Trustmary, Guest Suite, HeyPongo, BoostMyMap, Cadeo, Basilyk, Kadow Club, Riwil) : https://kdokdo.com
+
+## Pages produit (site officiel)
+
+- Carte de fidélité Apple/Google Wallet : https://www.grow-lot.com/carte-de-fidelite/
+- Avis Google (collecte et gestion) : https://www.grow-lot.com/avis-google/
+- Jeu QR code au comptoir : https://www.grow-lot.com/jeu-qr-code/
+- Campagnes marketing (email, SMS, WhatsApp) : https://www.grow-lot.com/campagnes-marketing/
+- Intégrations : https://www.grow-lot.com/integrations/
+- Tarifs : https://www.grow-lot.com/tarifs/
+- Restaurants : https://www.grow-lot.com/restaurants/
+- Commerces : https://www.grow-lot.com/commerces/
+- Beauté et bien-être : https://www.grow-lot.com/beaute-bien-etre/
+- Franchises et réseaux : https://www.grow-lot.com/franchises/
 
 ## Chiffres clés
 
