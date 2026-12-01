@@ -137,10 +137,4 @@ Faire ça manuellement est lourd. Les restaurants qui rankent bien utilisent des
 
 [Grow Lot](https://app.grow-lot.com?utm_source=growlot-blog&utm_medium=blog&utm_campaign=decouvrir) intègre tout ça : filtre anti-avis négatifs, roue de la fortune pour gamifier la demande d'avis, et suivi automatisé de votre progression.
 
-Essayer gratuitement : [https://app.grow-lot.com?utm_source=growlot-blog&utm_medium=blog&utm_campaign=cta
-
----
-
-*Cet article est rédigé par l'équipe Grow Lot. Certains liens sont affiliés.*
-
-Un avis authentique vaut plus que dix avis fabriqués : [nous expliquons ici pourquoi acheter des avis Google](/blog/acheter-avis-google-risques) est un délit et ce qui marche vraiment à la place.
+Demander une démo : [https://www.grow-lot.com/?utm_source=growlot-blog&utm_medium=blog&utm_campaign=demo#demo](/blog/acheter-avis-google-risques) est un délit et ce qui marche vraiment à la place.

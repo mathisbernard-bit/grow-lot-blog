@@ -3,7 +3,9 @@ const { title, description, date, category, author, faqs, lang = 'fr' } = Astro.
 const isEN = lang === 'en';
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const logoUrl = "https://media.base44.com/images/public/69d90908f4f5dee0cdc0b7ac/7df7d4a03_Logoblanc.png";
-const signupUrl = "https://app.grow-lot.com?utm_source=growlot-blog&utm_medium=blog&utm_campaign=cta";
+const demoUrl = isEN
+  ? "https://www.grow-lot.com/en/?utm_source=growlot-blog&utm_medium=blog&utm_campaign=demo#demo"
+  : "https://www.grow-lot.com/?utm_source=growlot-blog&utm_medium=blog&utm_campaign=demo#demo";
 const siteUrl = "https://www.grow-lot.com";
 const blogUrl = "https://blog.grow-lot.com";
 const isArticle = !!date;
@@ -11,12 +13,12 @@ const isArticle = !!date;
 const i18n = {
   blogLabel: isEN ? "Grow Lot Blog" : "Blog Grow Lot",
   blogLink: isEN ? "/en" : "/",
-  ctaLabel: isEN ? "Try for free →" : "Essayer gratuitement →",
+  ctaLabel: isEN ? "Book a demo →" : "Demander une démo →",
   footerTagline: isEN ? "The loyalty solution for local businesses." : "La solution de fidélisation pour les commerçants.",
   footerDisclaimer: isEN ? "Content written by the Grow Lot team. Some links may be affiliated." : "Contenu rédigé par l'équipe Grow Lot. Certains liens peuvent être affiliés.",
   ctaBoxTitle: isEN ? "Ready to grow customer loyalty?" : "Prêt à fidéliser vos clients avec Grow Lot ?",
   ctaBoxDesc: isEN ? "Lucky wheel, automated Google review collection, smart review filter — all in one, from €19/month." : "Roue de la fortune, collecte d'avis automatisée, filtre intelligent d'avis — tout en un, à partir de 19 € HT/mois.",
-  ctaBoxBtn: isEN ? "Start for free →" : "Démarrer gratuitement →",
+  ctaBoxBtn: isEN ? "Book a demo →" : "Demander une démo →",
   ctaBoxLoyaltyCard: isEN ? "Discover the Wallet loyalty card →" : "Découvrir la carte de fidélité Wallet →",
   ctaBoxPricing: isEN ? "See pricing" : "Voir les tarifs",
   footerProductTitle: isEN ? "Product" : "Produit",
@@ -441,7 +443,7 @@ const breadcrumbSchema = isArticle ? {
     </div>
     <nav class="header-nav">
       <a href={i18n.blogLink}>{isEN ? "Home" : "Accueil"}</a>
-      <a href={signupUrl} target="_blank" class="btn-cta">{i18n.ctaLabel}</a>
+      <a href={demoUrl} target="_blank" class="btn-cta">{i18n.ctaLabel}</a>
     </nav>
   </header>
 
