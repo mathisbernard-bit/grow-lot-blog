@@ -68,3 +68,5 @@ A paper punch card would never have produced these results.
 **Loyalty is no longer a competitive advantage — it's a necessity.** The merchants who survive competition from large chains and e-commerce will be those who transformed occasional customers into ambassadors.
 
 [Discover Grow Lot for free →](https://app.grow-lot.com?utm_source=growlot-blog&utm_medium=blog&utm_campaign=article-card-en)
+
+**Related:** [Digital loyalty cards in Apple and Google Wallet](/en/blog/digital-loyalty-card-apple-google-wallet-2026)

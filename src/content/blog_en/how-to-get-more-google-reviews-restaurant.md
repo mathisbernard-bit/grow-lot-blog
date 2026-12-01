@@ -76,3 +76,5 @@ Consistency is everything. 5 reviews per week all year is infinitely more valuab
 ---
 
 *Grow Lot is used by 100+ merchants in France to automate their Google review collection. [Discover Grow Lot →](https://app.grow-lot.com?utm_source=growlot-blog&utm_medium=blog&utm_campaign=cta)*
+
+**Related:** [Buying Google reviews: the real risks](/en/blog/buying-google-reviews-risks-2026) · [Digital loyalty cards that drive repeat visits](/en/blog/digital-loyalty-card-apple-google-wallet-2026)

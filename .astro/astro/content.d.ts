@@ -294,9 +294,23 @@ declare module 'astro:content' {
   collection: "blog_en";
   data: InferEntrySchema<"blog_en">
 } & { render(): Render[".md"] };
+"buying-google-reviews-risks-2026.md": {
+	id: "buying-google-reviews-risks-2026.md";
+  slug: "buying-google-reviews-risks-2026";
+  body: string;
+  collection: "blog_en";
+  data: InferEntrySchema<"blog_en">
+} & { render(): Render[".md"] };
 "customer-loyalty-key-numbers.md": {
 	id: "customer-loyalty-key-numbers.md";
   slug: "customer-loyalty-key-numbers";
+  body: string;
+  collection: "blog_en";
+  data: InferEntrySchema<"blog_en">
+} & { render(): Render[".md"] };
+"digital-loyalty-card-apple-google-wallet-2026.md": {
+	id: "digital-loyalty-card-apple-google-wallet-2026.md";
+  slug: "digital-loyalty-card-apple-google-wallet-2026";
   body: string;
   collection: "blog_en";
   data: InferEntrySchema<"blog_en">
@@ -325,6 +339,13 @@ declare module 'astro:content' {
 "loyalty-without-punch-card-2026.md": {
 	id: "loyalty-without-punch-card-2026.md";
   slug: "loyalty-without-punch-card-2026";
+  body: string;
+  collection: "blog_en";
+  data: InferEntrySchema<"blog_en">
+} & { render(): Render[".md"] };
+"turn-occasional-customers-into-regulars.md": {
+	id: "turn-occasional-customers-into-regulars.md";
+  slug: "turn-occasional-customers-into-regulars";
   body: string;
   collection: "blog_en";
   data: InferEntrySchema<"blog_en">

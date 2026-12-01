@@ -68,3 +68,5 @@ This is legal, ethical, and makes a measurable difference on your average rating
 The merchants who grow fastest aren't those with the best products — they're those who have built **systems** around loyalty. Automated review requests, gamification at checkout, targeted email campaigns — these aren't extras, they're infrastructure.
 
 [See how Grow Lot helps you build that infrastructure →](https://app.grow-lot.com?utm_source=growlot-blog&utm_medium=blog&utm_campaign=article-strategies-en)
+
+**Related:** [Turning occasional customers into regulars](/en/blog/turn-occasional-customers-into-regulars)

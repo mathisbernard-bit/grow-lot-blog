@@ -75,3 +75,5 @@ From €19/month (Essentiel plan), it pays for itself from the first reactivated
 ---
 
 *Article written by the Grow Lot team, based on data from 100+ partner merchants in France.*
+
+**Related:** [Digital loyalty cards in Apple and Google Wallet](/en/blog/digital-loyalty-card-apple-google-wallet-2026) · [Turning occasional customers into regulars](/en/blog/turn-occasional-customers-into-regulars)
